@@ -8,7 +8,7 @@ const channels = [
     { id: 'syFFNE0C6TE', name: '+ 100 Ferramentas para Gestão de Redes Sociais' },
     { id: 'hrRMk0HPhYA', name: 'Ferramenta Gratuita para Criar uma PAUTA DE CONTEÚDO para Redes Sociais [+ Modelo Grátis]' },
     { id: 'Bj6iaXe1DAY', name: 'Como Agendar Posts nas Redes Sociais? DE GRAÇA e Sem Bloqueios!' },
-    { id: 'F0VDx14Qta4', name: 'Gerenciamento de Redes Sociais – Mini Treinamento | Dicas e Ferramentas para suas Mídias Sociais.' },
+    { id: 'F0VDx14Qta4', name: 'Gerenciamento de Redes Sociais – Mini Treinamento | Dicas e Ferramentas para suas Mídias Sociais.' }
 ];
 
 // Estado atual
