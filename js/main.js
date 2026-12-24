@@ -1,8 +1,14 @@
 // Lista de vídeos do YouTube (IDs extraídos das URLs)
 const channels = [
-    { id: 'LakjhD7SWRE', name: 'aula - 01' },
-    { id: 'e8dQeAIUIs8', name: 'aula - 02' },
-    { id: 'd0jiLHJGRwM', name: 'aula - 03' },
+    { id: 'p_SZ7L1R2qg', name: 'Gerenciamento de Redes Sociais, como começar? Gestão de Redes Sociais para Iniciantes!' },
+    { id: 'yGsgq4TdBlE', name: '6 Simples Passos para Usar as Redes Sociais para Pequenas Empresas | NÃO IGNORE o 6º Passo!' },
+    { id: '7v6eW-NgGdM', name: '⭐ 50 Ideias de Conteúdo - Nunca mais fique sem o que postar!' },
+    { id: 'VsjbGnkEjRY', name: 'Como Criar Posts usando APENAS seu CELULAR | Não precisa Saber Design [APP Grátis]' },
+    { id: 'EoIakDbdWEM', name: 'Como Criar Post Carrossel ou Sequencial no Instagram ou Facebook? 100% Grátis e Online' },
+    { id: 'syFFNE0C6TE', name: '+ 100 Ferramentas para Gestão de Redes Sociais' },
+    { id: 'hrRMk0HPhYA', name: 'Ferramenta Gratuita para Criar uma PAUTA DE CONTEÚDO para Redes Sociais [+ Modelo Grátis]' },
+    { id: 'Bj6iaXe1DAY', name: 'Como Agendar Posts nas Redes Sociais? DE GRAÇA e Sem Bloqueios!' },
+    { id: 'F0VDx14Qta4', name: 'Gerenciamento de Redes Sociais – Mini Treinamento | Dicas e Ferramentas para suas Mídias Sociais.' },
 ];
 
 // Estado atual
